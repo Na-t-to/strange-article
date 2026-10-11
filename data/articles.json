@@ -1,5 +1,29 @@
 [
   {
+    "slug": "sea-silk-gloves",
+    "title": "貝のひげで手袋を編む",
+    "originalTitle": "Sea silk project ／ A mysterious little piece",
+    "authors": [
+      "Felicitas Maeder",
+      "Penelope Walton Rogers",
+      "Margarita Gleba"
+    ],
+    "year": 2019,
+    "publishedAt": "2026-10-11",
+    "tags": [
+      "工芸",
+      "自然史",
+      "衣服"
+    ],
+    "readingMinutes": 6,
+    "sourceUrl": "https://tidsskrift.dk/atr/article/view/166870",
+    "excerpt": "海底で貝を固定していた繊維が、人の五本の指を包む。海絹の手袋を探す旅は服飾館から自然史の棚へ進み、八センチの布片には貝・カイコ・獣毛の糸が見つかった。",
+    "image": "assets/visual-sea-silk-gloves.webp",
+    "imageAlt": "細い繊維の束が付いた細長い二枚貝と、茶色の編み手袋。櫛、紡錘、小さな布片と拡大鏡を標本トレーに並べ、背景に海草の中に立つ貝を描いた版画風の挿絵",
+    "imageCaption": "図版：自動生成",
+    "featured": true
+  },
+  {
     "slug": "merian-guava-spiders",
     "title": "鳥を捕らえるクモを、グアバの枝に描く",
     "originalTitle": "Metamorphosis insectorum Surinamensium（第18図ほか）",
@@ -16,7 +40,7 @@
     "sourceUrl": "https://www.dbnl.org/tekst/meri002meta01_01/meri002meta01_01_0019.php",
     "excerpt": "グアバの枝には、鳥を押さえるクモ、葉を運ぶアリ、卵のある巣が並ぶ。メーリアンの博物図譜から、標本箱に欠けていた時間、三か月待った羽化、観察と伝聞が同居する一枚を読む。",
     "readingMinutes": 19,
-    "featured": true,
+    "featured": false,
     "imageCaption": "図版：自動生成",
     "image": "assets/visual-merian-guava-spiders.webp",
     "imageAlt": "グアバの実と食痕のある葉、絹の住居から出るクモ、小鳥を押さえるクモ、葉片を運ぶアリ。下には幼虫、繭、蛾、細筆と標本箱を別々の観察図として並べた版画風の挿絵"
